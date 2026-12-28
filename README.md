@@ -1,5 +1,7 @@
 # Fraud line simulator
 
+**[Open the live simulator](https://gauravatbhu.github.io/fraud-line-simulator/)**
+
 Where should a lender draw the line on fraud? Set it too tight and honest people are turned away. Set it too loose and the money goes to the wrong ones.
 
 This is a small working prototype for exploring that trade. Each dot is one of 1,000 made-up people. You drag two lines to decide who gets through, who is asked for an extra check, and who is stopped.
